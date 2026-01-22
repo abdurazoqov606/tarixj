@@ -1,0 +1,7 @@
+{
+  "name": "Tarix Charxpalagi - O'yinli Viktorina",
+  "description": "9-sinf Jahon tarixi asosida yaratilgan interaktiv charxpalak o'yini. O'yin musiqa va qiziqarli savollar bilan boyitilgan.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
